@@ -3,7 +3,7 @@
 A full decompilation for the scripts in Sonic 1 & 2's 2013 mobile remakes, and the Sega Classics port of Sonic CD for Amazon Fire TV.
 
 These scripts have been manually reverted back to what the original scripts could've looked like. This means that:
-* Function IDs have been recoverted back to proper function names
+* Function IDs have been recovered back to proper function names
 * Functions are in the proper order
 * Default aliases have been re-added where possible
 * Re-added static variables and tables
